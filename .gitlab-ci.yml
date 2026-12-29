@@ -25,7 +25,8 @@ build_image:
     - chmod +x ./ci/deliver.sh
     - ./ci/deliver.sh
 
-deploy_image:
+# Disabled: there is no runner with the tag web any more. Remove the leading dot to enable the job again.
+.deploy_image:
   stage: deploy
   needs:
     - build_image
